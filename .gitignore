@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local video backups (no se commitean; el cats-home.mp4 final sí)
+*-original.mp4
+*:Zone.Identifier
